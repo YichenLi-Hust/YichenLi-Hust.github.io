@@ -32,6 +32,7 @@ I am passionate about **distributed learning** among mobile devices. My current 
 **PS: If you are interested in collaborating with me or want to have a chat, always feel free to contact me through e-mail or <ins>Wechat</ins>: ycli_hust**
 
 ## 🔥 Key News (From 2025)
+- 2026.12: 🎉🎉 One paper was accepted by ICLR'27!
 - 2026.12: 🎉🎉 Four papers were accepted by AAAI'27!
 - 2026.11: 🎉🎉 "Unleashing the Power of Continual Learning on Non-Centralized Devices: A Survey", IEEE Communications Surveys & Tutorials (IF=50.6, JCR=Q1), was awarded **_ESI 1% Highly Cited Paper_**!
 - 2026.10: 🎉🎉 Rewarded with NeurIPS'26 Top Reviewer Distinction!
@@ -188,6 +189,7 @@ for Federated Continual Learning. Submitted to IEEE Transactions on Pattern Anal
 10. Lingxiao Kong, Wenchao Xu, Chenran Zhang, Lei Wu, Haozhao Wang, **Yichen Li**, Ruixuan Li. SplitFed: Feature-Based Defense against Byzantine Attacks in Split Learning. Submitted to Neural Networks (NN) **<font color=Blue>(CCF-B)</font>**-->
 
 ## 🏆 Honor & Award
+- 2026.12 Huawei Scholarship (<ins>华为奖学金</ins>), HUST
 - 2026.09 Doctoral First-Class Academic Scholarship (<ins>博士一等学业奖学金</ins>), HUST
 - 2026.09 Science and Technology Innovation Award (<ins>科技创新奖</ins>), HUST
 - 2026.09 Merit Student (<ins>三好学生</ins>), HUST
